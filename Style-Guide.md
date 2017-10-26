@@ -7,6 +7,6 @@ The format for listing episodes should be the following
 
 ```CSS
 <ul>
-     <li><strong>Season # Episode # “Episode title”</strong> – Episode description.</li>
+     <li><strong>Season # Episode # “Episode Title”</strong> – Episode description.</li>
 </ul>
 ```
