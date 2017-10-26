@@ -1,0 +1,5 @@
+The biggest thing to keep in mind is that we are not a review/recap site like AfterEllen or TWoP. We're also not a news site like TV|Line or anything like that. We're a central database to list all shows on TV that have lesbians in them, and all those characters as well. Because of that, it begs the question "What do we blog about?"
+
+Well, we do report on news and information. Like the GLAAD's report on the state of gay on TV? That's fair game. So is excitement about a new show or a new character. When we say we're not a recap site, we mean we're not writing a review of every episode of The Good Wife where Kalinda shows up. We may write up how awesome a recent episode was where Rookie Blue's Gail kisses Holly, but we don't need to have a separate post for each. Also we may report on major Lez Breaking News, like Grey's Anatomy and the Calzona break up. Heck, the fact that an actor who plays a lesbian comes out is fair game!
+
+So yes, go ahead and post news, but don't feel like you can't post something or that you have to.
