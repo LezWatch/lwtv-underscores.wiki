@@ -1,4 +1,5 @@
-## Welcome to the lwtv-underscores wiki!
+## Welcome to the LezWatch.TV wiki!
 
-![](https://i0.wp.com/lezwatchtv.com/wp-content/uploads/2018/02/LezWatchLogo-no-margin.png?w=537&ssl=1)
+![[https://github.com/LezWatch/lwtv-underscores/wiki/images/LezWatchLogo-no-margin.png?w=537&ssl=1|alt=listicle]]
 
+This is where we try to explain everything.
